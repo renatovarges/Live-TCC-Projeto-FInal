@@ -67,18 +67,18 @@ Edenílson,BOT,Meia,5.62,3.0,-0.16,22,63289,6
 Huguinho,BOT,Meia,4.76,2.98,0.0,15,141400,7
 Marquinhos,BOT,Meia,0.85,0.0,0.0,1,146410,6
 Medina,BOT,Meia,6.55,3.47,-0.3,25,109987,7
-Montoro,BOT,Meia,6.56,2.51,0.35,26,142890,2
+Montoro,BOT,Meia,6.56,2.51,0.35,26,142890,7
 Victor Hugo,BOT,Meia,1.0,0.0,0.0,0,151405,6
 Wallace Davi,BOT,Meia,4.0,0.0,0.0,0,133696,6
-Ziyech,BOT,Meia,8.14,3.73,0.49,8,99520,2
+Ziyech,BOT,Meia,8.14,3.73,0.49,8,99520,6
 Tite,BOT,Técnico,8.73,4.43,0.27,15,45125,7
 Anthony,BOT,Zagueiro,3.0,0.0,0.0,0,130282,6
-Arthur Chaves,BOT,Zagueiro,3.91,-1.4,0.0,2,111412,2
+Arthur Chaves,BOT,Zagueiro,3.91,-1.4,0.0,2,111412,7
 Ferraresi,BOT,Zagueiro,6.28,4.04,-1.0,29,105300,3
 Herick,BOT,Zagueiro,1.0,0.0,0.0,0,151406,6
-Justino,BOT,Zagueiro,3.45,2.9,-0.66,13,146430,2
-Kaio,BOT,Zagueiro,6.66,1.0,0.0,1,91158,2
-Lucas Monzón,BOT,Zagueiro,3.24,1.44,0.0,5,124483,2
+Justino,BOT,Zagueiro,3.45,2.9,-0.66,13,146430,6
+Kaio,BOT,Zagueiro,6.66,1.0,0.0,1,91158,7
+Lucas Monzón,BOT,Zagueiro,3.24,1.44,0.0,5,124483,6
 Cassierra,CAM,Atacante,6.61,2.5,0.0,21,95362,2
 Cauã Soares,CAM,Atacante,1.77,1.06,0.0,8,147089,6
 Cuello,CAM,Atacante,8.97,6.26,0.0,25,98909,7
@@ -96,7 +96,7 @@ Natanael,CAM,Lateral,8.5,5.24,0.0,23,107554,7
 Preciado,CAM,Lateral,7.45,4.46,0.0,14,106302,6
 Renan Lodi,CAM,Lateral,9.52,5.03,0.0,27,96591,7
 Wanderson,CAM,Lateral,1.0,0.0,0.0,0,142641,6
-Alan Franco,CAM,Meia,4.9,2.1,0.0,23,39656,5
+Alan Franco,CAM,Meia,4.9,2.1,0.0,23,39656,6
 Alexsander,CAM,Meia,6.33,3.51,0.0,12,118774,6
 Bernard,CAM,Meia,5.2,3.87,0.0,26,72460,7
 Castaño,CAM,Meia,4.03,1.16,0.0,10,124961,7
@@ -152,8 +152,8 @@ Portilla,CAP,Meia,2.6,1.22,0.0,22,131832,6
 Riquelme,CAP,Meia,1.42,1.13,0.0,6,130906,6
 Zapelli,CAP,Meia,5.07,1.99,0.19,23,125926,7
 Odair Hellmann,CAP,Técnico,9.48,5.67,0.71,33,92273,7
-Aguirre,CAP,Zagueiro,5.51,3.04,0.0,28,123869,7
-Arthur Dias,CAP,Zagueiro,5.69,3.53,-0.48,29,130843,6
+Aguirre,CAP,Zagueiro,5.51,3.04,0.0,28,123869,2
+Arthur Dias,CAP,Zagueiro,5.69,3.53,-0.48,29,130843,2
 Bruno Baldini,CAP,Zagueiro,0.93,0.1,0.0,1,142439,6
 Dantas,CAP,Zagueiro,4.43,1.94,-0.09,7,123445,7
 Kauan Alemão,CAP,Zagueiro,1.78,0.0,0.0,1,147565,6
@@ -187,7 +187,7 @@ Gustavo,CFC,Meia,3.3,0.9,0.0,4,110633,6
 Josué,CFC,Meia,6.26,4.2,-0.23,31,84626,7
 Khensane,CFC,Meia,1.0,0.0,0.0,0,141954,6
 Matheus Dias,CFC,Meia,1.0,0.0,0.0,0,130283,6
-Nicolás Fonseca,CFC,Meia,3.0,0.55,0.0,7,117926,7
+Nicolás Fonseca,CFC,Meia,3.0,0.55,0.0,7,117926,2
 Richard,CFC,Meia,3.31,0.83,0.0,3,86711,6
 Sebastián Gómez,CFC,Meia,4.27,2.51,0.22,30,104811,7
 Vini Paulista,CFC,Meia,3.4,2.08,-0.26,28,112576,6
@@ -195,7 +195,7 @@ Vitor Tissi,CFC,Meia,1.42,1.16,-0.23,9,141344,6
 Guilherme Bossle,CFC,Técnico,8.77,4.82,1.11,3,107807,7
 Gabriel Ibson,CFC,Zagueiro,1.0,0.0,0.0,0,151825,6
 Jacy,CFC,Zagueiro,5.7,3.92,0.0,29,97878,7
-Maicon,CFC,Zagueiro,5.37,2.37,1.67,16,71227,6
+Maicon,CFC,Zagueiro,5.37,2.37,1.67,16,71227,2
 Rodrigo Moledo,CFC,Zagueiro,4.8,2.72,0.0,8,63354,5
 Thiago Santos,CFC,Zagueiro,5.53,3.24,1.47,25,78855,7
 Tiago Cóser,CFC,Zagueiro,4.06,2.48,0.52,29,109127,7
@@ -249,7 +249,7 @@ Luizinho,COR,Atacante,1.0,0.0,0.0,0,140167,6
 Memphis Depay,COR,Atacante,8.7,2.37,0.0,15,85048,2
 Nícollas,COR,Atacante,1.0,0.0,0.0,0,150826,6
 Pedro Raul,COR,Atacante,3.02,1.08,0.0,17,98225,6
-Vitinho,COR,Atacante,7.61,4.27,0.0,13,78435,2
+Vitinho,COR,Atacante,7.61,4.27,0.0,13,78435,6
 Yuri Alberto,COR,Atacante,10.06,4.13,0.0,23,100652,2
 Felipe Longo,COR,Goleiro,2.0,0.0,0.0,0,131753,6
 Hugo Souza,COR,Goleiro,9.39,4.63,0.0,30,101574,7
@@ -268,7 +268,7 @@ Breno Bidon,COR,Meia,8.69,3.93,0.0,32,117910,7
 Carrillo,COR,Meia,3.8,1.25,0.0,24,77485,6
 Charles,COR,Meia,2.88,1.01,0.0,8,96342,6
 Dieguinho,COR,Meia,3.13,1.31,0.0,19,141995,6
-Garro,COR,Meia,9.63,4.85,0.0,30,117632,2
+Garro,COR,Meia,9.63,4.85,0.0,30,117632,7
 Labyad,COR,Meia,4.52,2.05,0.0,11,104036,5
 Matheus Pereira,COR,Meia,2.45,0.65,0.0,20,90370,6
 Raniele,COR,Meia,7.77,4.39,0.0,25,95556,2
@@ -320,19 +320,19 @@ João Marcelo,CRU,Zagueiro,5.33,3.2,0.0,17,105047,5
 Kelvin,CRU,Zagueiro,1.0,0.0,0.0,0,151289,6
 Villalba,CRU,Zagueiro,7.35,3.57,0.0,18,106593,6
 Vitor Militão,CRU,Zagueiro,1.0,0.0,0.0,0,152668,6
-Bruno Henrique,FLA,Atacante,5.45,2.28,0.62,27,90285,2
+Bruno Henrique,FLA,Atacante,5.45,2.28,0.62,27,90285,6
 Douglas Telles,FLA,Atacante,2.0,0.0,0.0,0,145705,6
 Joaquín Freitas,FLA,Atacante,3.57,1.66,0.0,9,150251,6
 Josmar,FLA,Atacante,2.0,0.0,0.0,0,146814,6
 Luiz Araújo,FLA,Atacante,6.75,2.76,0.0,18,82627,2
 Pedro,FLA,Atacante,15.02,8.05,-0.45,34,94583,7
 Plata,FLA,Atacante,11.44,6.65,1.02,22,109096,5
-Samuel Lino,FLA,Atacante,14.72,9.68,1.32,33,98873,2
+Samuel Lino,FLA,Atacante,14.72,9.68,1.32,33,98873,7
 Valencia,FLA,Atacante,5.91,1.5,0.0,1,108602,6
-Andrew,FLA,Goleiro,3.0,0.0,0.0,0,103183,6
+Andrew,FLA,Goleiro,3.0,0.0,0.0,0,103183,7
 Dyogo Alves,FLA,Goleiro,3.0,0.0,0.0,0,122318,6
 Léo Nannetti,FLA,Goleiro,2.0,0.0,0.0,0,130189,6
-Rossi,FLA,Goleiro,8.58,4.64,0.51,34,99552,7
+Rossi,FLA,Goleiro,8.58,4.64,0.51,34,99552,6
 Alex Sandro,FLA,Lateral,7.73,3.13,-0.48,22,61987,3
 Ayrton Lucas,FLA,Lateral,7.69,4.22,-0.15,21,88393,7
 Daniel Sales,FLA,Lateral,2.0,0.0,0.0,0,122320,6
@@ -341,7 +341,7 @@ Johnny,FLA,Lateral,0.89,0.0,0.0,1,142868,6
 Varela,FLA,Lateral,7.79,4.73,-0.84,27,84816,6
 Arrascaeta,FLA,Meia,13.14,5.09,0.33,24,87863,2
 Carrascal,FLA,Meia,10.91,6.94,-1.38,27,105436,2
-De la Cruz,FLA,Meia,4.45,0.95,0.0,13,99228,6
+De la Cruz,FLA,Meia,4.45,0.95,0.0,13,99228,2
 Erick Pulgar,FLA,Meia,6.47,2.99,0.0,23,91473,7
 Evertton Araújo,FLA,Meia,2.59,1.17,0.0,18,115914,6
 Jorginho,FLA,Meia,8.61,4.0,-0.63,28,84735,2
@@ -355,9 +355,9 @@ Leonardo Jardim,FLA,Técnico,13.09,7.4,-0.05,32,88963,7
 Daniel Silva,FLA,Zagueiro,1.0,0.0,0.0,0,147875,6
 Danilo,FLA,Zagueiro,5.74,2.81,-0.26,12,69783,6
 João Victor,FLA,Zagueiro,4.34,6.5,0.0,1,140492,6
-Léo Ortiz,FLA,Zagueiro,8.47,4.18,0.41,29,97867,2
-Léo Pereira,FLA,Zagueiro,8.51,4.52,0.0,28,83528,7
-Vitão,FLA,Zagueiro,6.35,2.39,-0.81,11,97900,2
+Léo Ortiz,FLA,Zagueiro,8.47,4.18,0.41,29,97867,7
+Léo Pereira,FLA,Zagueiro,8.51,4.52,0.0,28,83528,6
+Vitão,FLA,Zagueiro,6.35,2.39,-0.81,11,97900,7
 Cano,FLU,Atacante,4.14,2.03,0.0,9,79631,6
 Canobbio,FLU,Atacante,10.61,6.74,-1.64,25,102928,6
 Hulk,FLU,Atacante,11.27,6.01,-0.52,28,39148,6
@@ -415,7 +415,7 @@ Marlon,GRE,Lateral,9.73,6.19,-0.07,16,91706,7
 Pedro Gabriel,GRE,Lateral,4.93,3.28,0.0,16,141594,6
 Vitor Ramon,GRE,Lateral,1.0,0.2,0.0,1,148092,6
 Bernardo Zortea,GRE,Meia,1.1,0.88,0.0,5,142260,6
-Danilo Barbosa,GRE,Meia,3.1,0.69,-0.12,9,86777,6
+Danilo Barbosa,GRE,Meia,3.1,0.69,-0.12,9,86777,2
 Dodi,GRE,Meia,2.87,0.89,-0.29,13,89883,7
 Jefinho,GRE,Meia,1.46,1.5,0.0,1,147545,6
 João Borne,GRE,Meia,1.0,0.0,0.0,0,152259,6
@@ -632,14 +632,14 @@ João Paulo,SAN,Goleiro,6.94,-0.35,0.0,2,85425,6
 João Pedro,SAN,Goleiro,1.0,0.0,0.0,0,132750,6
 Rodrigo Falcão,SAN,Goleiro,1.0,0.0,0.0,0,130309,6
 Davizinho,SAN,Lateral,2.01,1.62,0.0,4,150959,6
-Escobar,SAN,Lateral,9.11,5.74,-0.61,22,102975,6
+Escobar,SAN,Lateral,9.11,5.74,-0.61,22,102975,2
 Igor Vinícius,SAN,Lateral,9.57,6.13,-0.37,20,95466,6
 Rafael Gonzaga,SAN,Lateral,2.5,1.3,0.0,3,149715,6
 Rodinei,SAN,Lateral,5.5,2.98,-0.77,9,73992,7
 Vini Lira,SAN,Lateral,3.79,2.42,0.0,4,141868,5
 Arthur Melo,SAN,Meia,7.54,3.32,-1.06,15,90532,7
 Barreal,SAN,Meia,10.02,4.81,0.0,24,126471,5
-Gabriel Bontempo,SAN,Meia,5.19,3.8,-0.5,28,141754,7
+Gabriel Bontempo,SAN,Meia,5.19,3.8,-0.5,28,141754,2
 Gabriel Menino,SAN,Meia,8.21,4.54,-0.32,11,103767,6
 Gustavo Henrique,SAN,Meia,5.41,4.73,0.0,20,141776,7
 João Schmidt,SAN,Meia,3.74,1.71,0.0,17,77777,6
@@ -648,7 +648,7 @@ Miguelito,SAN,Meia,5.19,4.05,0.0,10,115025,6
 Neymar,SAN,Meia,18.46,9.2,-0.09,17,63007,7
 Oliva,SAN,Meia,5.91,3.01,0.0,23,101807,6
 Pepê Fermino,SAN,Meia,1.0,0.0,0.0,0,147736,6
-Philippe Coutinho,SAN,Meia,11.16,5.33,-0.2,10,68899,6
+Philippe Coutinho,SAN,Meia,11.16,5.33,-0.2,10,68899,2
 Rollheiser,SAN,Meia,5.36,3.0,-0.08,27,102256,6
 Samuel Pierri,SAN,Meia,1.88,0.45,0.0,2,150757,6
 Thaciano,SAN,Meia,5.25,1.89,0.0,18,87470,6
@@ -657,7 +657,7 @@ Cuca,SAN,Técnico,9.81,5.96,-0.77,26,42411,7
 João Alencar,SAN,Zagueiro,2.87,2.82,-0.96,5,144255,2
 João Ananias,SAN,Zagueiro,3.43,2.5,0.0,6,145563,6
 Luan Peres,SAN,Zagueiro,5.28,3.71,-0.97,27,84847,7
-Lucas Veríssimo,SAN,Zagueiro,8.15,3.96,0.0,17,93368,2
+Lucas Veríssimo,SAN,Zagueiro,8.15,3.96,0.0,17,93368,6
 André Silva,SAO,Atacante,3.18,0.48,0.0,16,131617,6
 Artur,SAO,Atacante,8.99,5.17,0.0,27,95799,6
 Calleri,SAO,Atacante,11.1,5.24,0.55,30,89840,6
@@ -686,7 +686,7 @@ Cauly,SAO,Meia,5.65,2.75,0.0,16,123360,6
 Danielzinho,SAO,Meia,5.63,2.25,-0.28,27,85403,6
 Djhordney,SAO,Meia,2.39,1.88,0.63,13,148215,6
 Lucas Moura,SAO,Meia,7.27,2.97,0.0,14,70164,6
-Marcos Antônio,SAO,Meia,5.73,2.54,0.0,24,106294,5
+Marcos Antônio,SAO,Meia,5.73,2.54,0.0,24,106294,6
 Newton,SAO,Meia,4.17,2.26,-0.3,17,104693,6
 Pablo Maia,SAO,Meia,4.57,1.93,0.54,25,113359,6
 Pedro Bezerra,SAO,Meia,1.35,1.2,0.35,1,141608,6
@@ -700,10 +700,10 @@ Rafael Tolói,SAO,Zagueiro,7.32,4.77,0.0,13,63008,5
 Sabino,SAO,Zagueiro,6.93,3.99,0.0,24,104075,5
 Andrey Fernandes,VAS,Atacante,1.41,1.7,0.0,1,141406,6
 Andrés Gómez,VAS,Atacante,11.33,6.56,-0.4,29,116706,7
-Brenner,VAS,Atacante,6.26,2.69,-0.23,20,99789,6
+Brenner,VAS,Atacante,6.26,2.69,-0.23,20,99789,7
 Bruno Duarte,VAS,Atacante,7.7,4.46,0.18,10,138941,7
 Bruno Lopes,VAS,Atacante,1.57,1.7,0.0,1,133690,6
-Colidio,VAS,Atacante,9.58,6.44,-2.02,14,114323,7
+Colidio,VAS,Atacante,9.58,6.44,-2.02,14,114323,5
 David,VAS,Atacante,4.31,2.57,0.0,25,90309,6
 João Vitor,VAS,Atacante,3.49,3.13,0.0,4,147883,6
 Loide Augusto,VAS,Atacante,3.0,0.0,0.0,0,141493,6
@@ -727,7 +727,7 @@ Johan Rojas,VAS,Meia,4.07,1.71,0.0,17,128433,6
 Lescano,VAS,Meia,9.92,6.47,-0.92,10,124552,7
 Lukas Zuccarello,VAS,Meia,2.32,1.3,0.0,1,130279,6
 Mateus Carvalho,VAS,Meia,4.0,0.0,0.0,0,118752,6
-Nuno Moreira,VAS,Meia,4.43,1.74,0.0,22,142279,5
+Nuno Moreira,VAS,Meia,4.43,1.74,0.0,22,142279,6
 Ramon Rique,VAS,Meia,3.48,2.81,0.0,11,150180,6
 Santiago Sosa,VAS,Meia,7.34,3.42,0.53,13,102255,7
 Tchê Tchê,VAS,Meia,4.39,2.75,0.0,22,86686,6
@@ -736,9 +736,9 @@ Pedro Emanuel,VAS,Técnico,10.12,6.07,-0.66,16,128177,7
 Bruno André,VAS,Zagueiro,1.0,0.0,0.0,0,145781,6
 Carlos Cuesta,VAS,Zagueiro,4.47,1.51,0.0,15,97095,5
 Gabriel Pereira,VAS,Zagueiro,6.09,4.65,-1.04,4,104387,7
-Lucas Freitas,VAS,Zagueiro,5.52,4.3,0.0,4,115141,2
+Lucas Freitas,VAS,Zagueiro,5.52,4.3,0.0,4,115141,7
 Robert Renan,VAS,Zagueiro,4.67,2.96,-1.05,32,117330,3
-Saldivia,VAS,Zagueiro,6.17,4.15,0.0,17,118655,2
+Saldivia,VAS,Zagueiro,6.17,4.15,0.0,17,118655,5
 Walace Falcão,VAS,Zagueiro,1.0,0.0,0.0,0,141184,6
 Alex Bruno,VIT,Atacante,2.37,0.36,0.0,5,107300,6
 Anderson Pato,VIT,Atacante,2.81,1.26,0.0,5,147268,6
@@ -756,15 +756,15 @@ Lucas Arcanjo,VIT,Goleiro,8.79,5.4,-0.96,29,104118,7
 Yuri Sena,VIT,Goleiro,0.64,-1.0,-0.36,0,107075,6
 Fabiano Souza,VIT,Lateral,3.85,0.23,0.0,3,141763,5
 Gean,VIT,Lateral,0.64,-1.3,0.0,1,143252,6
-Jamerson,VIT,Lateral,6.29,4.63,-0.62,21,116461,7
+Jamerson,VIT,Lateral,6.29,4.63,-0.62,21,116461,2
 Luan Cândido,VIT,Lateral,5.59,3.3,0.03,23,100848,6
 Mateus Silva,VIT,Lateral,8.67,6.14,0.0,13,111879,7
 Nathan Mendes,VIT,Lateral,7.52,5.02,0.0,12,113157,5
-Ramon,VIT,Lateral,9.94,5.45,1.87,18,101597,6
+Ramon,VIT,Lateral,9.94,5.45,1.87,18,101597,2
 Wanderson,VIT,Lateral,1.0,0.0,0.0,0,149807,6
 Alejandro,VIT,Meia,2.0,0.0,0.0,0,147878,6
 Baralhas,VIT,Meia,10.42,5.75,0.76,18,99440,7
-Caíque,VIT,Meia,4.46,2.43,0.09,28,90588,6
+Caíque,VIT,Meia,4.46,2.43,0.09,28,90588,7
 Dudu,VIT,Meia,5.01,3.95,0.0,2,104330,5
 Edenílson,VIT,Meia,2.96,1.42,0.0,11,130620,6
 Emmanuel Martínez,VIT,Meia,6.17,3.52,-0.06,26,103388,3
@@ -773,7 +773,7 @@ Pochettino,VIT,Meia,4.62,2.04,0.0,11,99267,6
 Rúben Ismael,VIT,Meia,3.55,0.0,0.0,1,145387,6
 Walace,VIT,Meia,3.05,1.18,0.0,9,88479,6
 Wendell,VIT,Meia,2.0,0.0,0.0,0,143253,6
-Zé Vitor,VIT,Meia,5.18,3.74,-0.28,22,107256,7
+Zé Vitor,VIT,Meia,5.18,3.74,-0.28,22,107256,6
 Rafael Lacerda,VIT,Técnico,9.16,5.23,0.53,17,106907,7
 Brítez,VIT,Zagueiro,5.31,3.24,-0.59,12,101995,7
 Cacá,VIT,Zagueiro,4.7,2.24,-0.1,24,102340,7
