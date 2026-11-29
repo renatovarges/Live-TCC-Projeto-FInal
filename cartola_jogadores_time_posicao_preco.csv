@@ -15,14 +15,14 @@ Léo Vieira,BAH,Goleiro,6.82,5.02,0.0,16,71043,5
 Ronaldo,BAH,Goleiro,8.76,6.12,-1.08,26,91101,7
 Victor Nascimento,BAH,Goleiro,1.0,0.0,0.0,0,122994,6
 Luciano Juba,BAH,Lateral,10.69,6.91,-0.77,32,107093,7
-Román Gómez,BAH,Lateral,8.34,4.54,0.0,17,132412,6
+Román Gómez,BAH,Lateral,8.34,4.54,0.0,17,132412,7
 Zé Guilherme,BAH,Lateral,4.03,2.65,0.0,6,123717,6
 Acevedo,BAH,Meia,6.23,4.32,-0.97,32,104783,3
 Caio Alexandre,BAH,Meia,3.57,1.04,0.33,24,106323,7
 David Martins,BAH,Meia,0.65,-0.1,0.0,3,140726,6
-Erick,BAH,Meia,6.18,3.94,-0.2,27,98022,2
+Erick,BAH,Meia,6.18,3.94,-0.2,27,98022,6
 Everton Ribeiro,BAH,Meia,7.78,3.32,0.08,24,51772,6
-Jean Lucas,BAH,Meia,8.54,4.73,-0.21,30,98517,2
+Jean Lucas,BAH,Meia,8.54,4.73,-0.21,30,98517,7
 Lautaro López,BAH,Meia,4.0,0.0,0.0,0,127628,6
 Michel Araújo,BAH,Meia,3.04,1.5,0.0,22,107173,6
 Rodrigo Nestor,BAH,Meia,6.07,4.2,0.01,28,106822,7
@@ -34,7 +34,7 @@ Fredi Lippert,BAH,Zagueiro,2.0,0.0,0.0,0,141419,6
 Kanu,BAH,Zagueiro,2.75,0.87,-0.31,10,98484,7
 Luiz Gustavo,BAH,Zagueiro,1.0,0.0,0.0,0,130393,6
 Marco Moreno,BAH,Zagueiro,4.41,1.82,0.0,4,120681,6
-Marcos Victor,BAH,Zagueiro,5.02,4.33,-0.9,13,115537,7
+Marcos Victor,BAH,Zagueiro,5.02,4.33,-0.9,13,115537,6
 Arthur Cabral,BOT,Atacante,9.41,4.9,0.77,26,92171,6
 Arthur Izaque,BOT,Atacante,1.0,0.0,0.0,0,147788,6
 Danilo Pereira,BOT,Atacante,4.76,2.52,0.0,9,114801,6
@@ -756,15 +756,15 @@ Lucas Arcanjo,VIT,Goleiro,8.79,5.4,-0.96,29,104118,7
 Yuri Sena,VIT,Goleiro,0.64,-1.0,-0.36,0,107075,6
 Fabiano Souza,VIT,Lateral,3.85,0.23,0.0,3,141763,5
 Gean,VIT,Lateral,0.64,-1.3,0.0,1,143252,6
-Jamerson,VIT,Lateral,6.29,4.63,-0.62,21,116461,2
+Jamerson,VIT,Lateral,6.29,4.63,-0.62,21,116461,6
 Luan Cândido,VIT,Lateral,5.59,3.3,0.03,23,100848,6
 Mateus Silva,VIT,Lateral,8.67,6.14,0.0,13,111879,7
 Nathan Mendes,VIT,Lateral,7.52,5.02,0.0,12,113157,5
-Ramon,VIT,Lateral,9.94,5.45,1.87,18,101597,2
+Ramon,VIT,Lateral,9.94,5.45,1.87,18,101597,7
 Wanderson,VIT,Lateral,1.0,0.0,0.0,0,149807,6
 Alejandro,VIT,Meia,2.0,0.0,0.0,0,147878,6
 Baralhas,VIT,Meia,10.42,5.75,0.76,18,99440,7
-Caíque,VIT,Meia,4.46,2.43,0.09,28,90588,7
+Caíque,VIT,Meia,4.46,2.43,0.09,28,90588,2
 Dudu,VIT,Meia,5.01,3.95,0.0,2,104330,5
 Edenílson,VIT,Meia,2.96,1.42,0.0,11,130620,6
 Emmanuel Martínez,VIT,Meia,6.17,3.52,-0.06,26,103388,3
@@ -773,7 +773,7 @@ Pochettino,VIT,Meia,4.62,2.04,0.0,11,99267,6
 Rúben Ismael,VIT,Meia,3.55,0.0,0.0,1,145387,6
 Walace,VIT,Meia,3.05,1.18,0.0,9,88479,6
 Wendell,VIT,Meia,2.0,0.0,0.0,0,143253,6
-Zé Vitor,VIT,Meia,5.18,3.74,-0.28,22,107256,6
+Zé Vitor,VIT,Meia,5.18,3.74,-0.28,22,107256,2
 Rafael Lacerda,VIT,Técnico,9.16,5.23,0.53,17,106907,7
 Brítez,VIT,Zagueiro,5.31,3.24,-0.59,12,101995,7
 Cacá,VIT,Zagueiro,4.7,2.24,-0.1,24,102340,7
